@@ -131,8 +131,11 @@ int main() {
 
 ## OUTPUT
 
-<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/0eedad13-e05d-4ed8-8de1-5429f4df7b9d" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/1ac49aab-0599-47d9-9025-2c040bbc026c" />
+<img width="1600" height="827" alt="cn exp 3-10 image 1" src="https://github.com/user-attachments/assets/bd763b38-0c43-4672-83be-86c8b04b8963" />
+
+<img width="1920" height="1008" alt="cn exp 3-10 image 2" src="https://github.com/user-attachments/assets/ad859c05-9ca9-473e-bccc-d47fdaeaddf4" />
+
+
 
 ## 🎯 RESULT
 Thus, a socket program was successfully written to transfer data between client and server, and its performance was studied.
